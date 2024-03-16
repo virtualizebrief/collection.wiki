@@ -25,4 +25,7 @@ Enterprise print solution taylor for Citrix though would do well in many deploym
 [Storefront](storefront) <br>
 Selection of custom themes and the end user session manager application and website.
 
+# About Michael Wood :runner:
+Father of five. Husband of one. Citrix expert in virtualization, Microsoft Certified Systems Engineer, Google Cloud Architect and much more working in the IT arena to make life better for humans.
+
 
