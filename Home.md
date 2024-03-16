@@ -14,7 +14,7 @@ a {
 Good place to start. Here you'll find a deeper dive into the collection with documentation and how tos providing a deeper insight on each subject.
 
 # Collections
-The real meat and potatoes around here. Set of things broken down into subject matters.
+The real meat and potatoes around here. Set of things laid out in subject matters.
 
 ### [Citrix Virtual App & Desktop tools](cvadtools) <br>
 * Collection of powershell scripts for unlocking the features of a Citrix site. Works for both on-prem and cloud platforms.
