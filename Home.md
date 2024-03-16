@@ -3,4 +3,4 @@
 
 # Welcome
 ###  Wiki for Virtualize Brief
-Good place to start. Here you'll find a deeper dive into the collection with documentation and how to's provided.
+Good place to start. Here you'll find a deeper dive into the collection with documentation and how tos providing a deeper insight.
