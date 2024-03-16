@@ -11,7 +11,7 @@ a {
 
 # Welcome
 ###  Wiki for Virtualize Brief
-Good place to start. Here you'll find a deeper dive into the collection with documentation and how tos providing a deeper insight.
+Good place to start. Here you'll find a deeper dive into the collection with documentation and how tos providing a deeper insight on each subject.
 
 # Collections
 The real meat and potatoes around here. Set of things broken down into subject matters.
