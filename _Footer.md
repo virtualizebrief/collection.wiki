@@ -1,1 +1,1 @@
-<center>Made with <font color=red>&#10084;</font> by <a href="https://virtualizebrief.com" target=”_virtualizebrief”>Virtualize Brief</a></center>
+<center><p align="center">Made with <font color=red>&#10084;</font> by <a href="https://virtualizebrief.com" target=”_virtualizebrief”>Virtualize Brief</a></p></center>
