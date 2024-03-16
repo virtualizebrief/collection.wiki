@@ -14,14 +14,15 @@ a {
 Good place to start. Here you'll find a deeper dive into the collection with documentation and how tos providing a deeper insight.
 
 # Collections
-Set of things broken down into subject matters.
+The real meat and potatoes around here. Set of things broken down into subject matters.
 
-### Citrix Virtual App & Desktop tools
-Here is some info about this.
+[Citrix Virtual App & Desktop tools](cvadtools) <br>
+Collection of powershell scripts for unlocking the features of a Citrix site. Works for both on-prem and cloud platforms.
 
-### Real Print
-Here is some info about this.
+[Real print](realprint) <br>
+Enterprise print solution taylor for Citrix though would do well in many deployments.
 
-### StoreFront
-Here is some info about this.
+[Storefront](storefront) <br>
+Selection of custom themes and the end user session manager application and website.
+
 
