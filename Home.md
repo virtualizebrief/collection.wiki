@@ -25,7 +25,7 @@ The real meat and potatoes around here. Set of things laid out in subject matter
 ### [Storefront](storefront) <br>
 * Selection of custom themes and the end user session manager application and website.
 
-# About Michael Wood :runner:
+## About Michael Wood :runner:
 Father of five. Husband of one. Citrix expert in virtualization, Microsoft Certified Systems Engineer, Google Cloud Architect and much more working in the IT arena to make life better for humans.
 
 
