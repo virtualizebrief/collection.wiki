@@ -11,13 +11,13 @@ The real meat and potatoes around here. Set of things laid out in subject matter
 - [**Citrix Virtual Apps & Desktops**](https://github.com/virtualizebrief/collection/wiki/Citrix-Virtual-App-&-Desktop-tools) <br>
 Collection of powershell scripts for unlocking the features of a Citrix site. Works for both on-prem and cloud platforms.
 
-- [**Igel thin client management**](igel) <br>
+- [**Igel profiles**](Igel-Profiles) <br>
 Profiles for configuring Igel devices. From themese to idle reboot schedules and more.
 
-- [**Real print**](https://github.com/virtualizebrief/collection/wiki/Real-print) <br>
+- [**Real print**](Real-print) <br>
 Enterprise print solution taylor for Citrix though would do well in many deployments.
 
-- [**Storefront**](https://github.com/virtualizebrief/collection/wiki/Storefront) <br>
+- [**Storefront**](Storefront) <br>
 Selection of custom themes and the end user session manager application and website.
 
 
