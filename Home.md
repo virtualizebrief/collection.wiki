@@ -5,7 +5,7 @@
 ###  Wiki for Virtualize Brief
 Good place to start. Here you'll find a deeper dive into the collection with documentation and how tos providing a deeper insight on each subject.
 
-# Collections
+# Collection
 The real meat and potatoes around here. Set of things laid out in subject matters.
 
 [**Citrix Virtual App & Desktop tools**](cvadtools) <br>
