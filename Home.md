@@ -11,7 +11,7 @@ The real meat and potatoes around here. Set of things laid out in subject matter
 [**Citrix Virtual App & Desktop tools**](https://github.com/virtualizebrief/collection/wiki/Citrix-Virtual-App-&-Desktop-tools) <br>
 Collection of powershell scripts for unlocking the features of a Citrix site. Works for both on-prem and cloud platforms.
 
-[**Real print**](realprint) <br>
+[**Real print**](https://github.com/virtualizebrief/collection/wiki/Real-print) <br>
 Enterprise print solution taylor for Citrix though would do well in many deployments.
 
 [**Storefront**](storefront) <br>
