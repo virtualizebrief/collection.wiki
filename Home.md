@@ -14,7 +14,7 @@ Collection of powershell scripts for unlocking the features of a Citrix site. Wo
 [**Real print**](https://github.com/virtualizebrief/collection/wiki/Real-print) <br>
 Enterprise print solution taylor for Citrix though would do well in many deployments.
 
-[**Storefront**](storefront) <br>
+[**Storefront**](https://github.com/virtualizebrief/collection/wiki/Storefront) <br>
 Selection of custom themes and the end user session manager application and website.
 
 
