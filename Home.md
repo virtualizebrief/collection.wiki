@@ -15,7 +15,7 @@ Covering the gamut of things for virtual computing. From vSphere, Horizon, Works
 ### [Igel](igel)
 When it comes to endpoint management, security and employee experience: Igel.
 
-### & more
+### [& more](more)
 The place to find the stuff that isn't exclusive to Citrix or VMware's application delivery platforms. It's more goodness.
 
 
