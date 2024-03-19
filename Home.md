@@ -6,15 +6,12 @@ Good place to start. Here you'll find a deeper dive into documentation and how t
 
 # Topics
 
-
+|Topics|
+|---|
 |[Citrix](citrix)|
-|---|
 |[VMware](vmware)|
-|---|
 |[Igel](igel)|
-|---|
 |[& more](&-more)|
-|---|
 
 The best in virtualization. From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.
 
