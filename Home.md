@@ -11,11 +11,12 @@ Good place to start. Here you'll find a deeper dive into documentation and how t
 |[VMware](vmware)|
 |[Igel](igel)|
 |[& more](&-more)|
+|---|
 
 The best in virtualization. From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.
 
 
-|---|
+
 Covering the gamut of things for virtual computing. From vSphere, Horizon, Workspace ONE and much more.
 
 
