@@ -4,8 +4,6 @@
 #  Wiki for Virtualize Brief
 Good place to start. Here you'll find a deeper dive into documentation and how tos providing a deeper insight on each subject.
 
-# Topics
-
 |Topics|About|
 |:---|:---|
 |[Citrix](citrix)|From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.|
