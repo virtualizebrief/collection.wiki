@@ -2,20 +2,20 @@
 |---|---|---|---|---|
 
 # Welcome
-###  Wiki for Virtualize Brief
+####  Wiki for Virtualize Brief
 Good place to start. Here you'll find a deeper dive into documentation and how tos providing a deeper insight on each subject.
 
 # Topics
-### [Citrix](citrix)
+#### [Citrix](citrix)
 The best in virtualization. From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.
 
-### [VMware](vmware)
+#### [VMware](vmware)
 Covering the gamut of things for virtual computing. From vSphere, Horizon, Workspace ONE and much more.
 
-### [Igel](igel)
+#### [Igel](igel)
 When it comes to endpoint management, security and employee experience: Igel.
 
-### [& more](more)
+#### [& more](&-more)
 The place to find the stuff that isn't exclusive to Citrix or VMware's application delivery platforms. It's more goodness.
 
 
