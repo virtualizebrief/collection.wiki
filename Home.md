@@ -6,13 +6,13 @@
 Good place to start. Here you'll find a deeper dive into documentation and how tos providing a deeper insight on each subject.
 
 # Topics
-### Citrix
+### [Citrix](citrix)
 The best in virtualization. From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.
 
-### VMware
+### [VMware](vmware)
 Covering the gamut of things for virtual computing. From vSphere, Horizon, Workspace ONE and much more.
 
-### Igel
+### [Igel](igel)
 When it comes to endpoint management, security and employee experience: Igel.
 
 ### & more
