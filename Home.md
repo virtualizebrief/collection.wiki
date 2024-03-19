@@ -1,13 +1,13 @@
 |[Home](https://github.com/virtualizebrief)|[GH wiki](https://github.com/virtualizebrief/home/wiki)|[Wood cloud](https://marketplace.woodcloud.one/) :arrow_upper_right:|[VB blog](https://virtualizebrief.woodcloud.one/) :arrow_upper_right:|[MW LinkedIn](https://www.linkedin.com/in/michaelcharleswood/) :arrow_upper_right:
-|---|---|---|---|---|
+|:---|:---|:---|:---|:---|
 
 #  Wiki for Virtualize Brief
 Good place to start. Here you'll find a deeper dive into documentation and how tos providing a deeper insight on each subject.
 
 # Topics
 
-|Topics||
-|---|---|
+|Topics|About|
+|:---|:---|
 |[Citrix](citrix)|From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.|
 |[VMware](vmware)|Covering the gamut of things for virtual computing. From vSphere, Horizon, Workspace ONE and much more.|
 |[Igel](igel)|When it comes to endpoint management, security and employee experience: Igel.|
