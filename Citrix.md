@@ -9,3 +9,11 @@ Powertools A set of Powershell based scripts to simplify managing a Citrix site 
 
 ##### By Michael Wood - 4 Mar 2024
 
+# Citrix Powertools Remove DG MachinesWithFaultState.ps1
+Powertools A set of Powershell based scripts to simplify managing a Citrix site and unlocking its hidden features. Remove-DG-MachinesWithFaultState.ps1 Check a delivery group for
+
+![image](https://github.com/virtualizebrief/collection/assets/153381859/6a5e999a-c3aa-442d-a2e9-a094153defdd)
+
+##### By Michael Wood - 9 Feb 2024
+
+
