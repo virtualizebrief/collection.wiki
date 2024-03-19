@@ -2,7 +2,8 @@
 <div class="p-4 shadow-4 rounded-3" style="background-color: hsl(0, 0%, 94%);">
   <h2>Hello world!</h2>
   <p>
-The best in virtualization. From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.
+    This is a simple hero unit, a simple jumbotron-style component for calling extra
+    attention to featured content or information.
   </p>
 
   <hr class="my-4" />
