@@ -6,22 +6,9 @@ Good place to start. Here you'll find a deeper dive into documentation and how t
 
 # Topics
 
-|Topics|
-|---|
-|[Citrix](citrix)|
-|[VMware](vmware)|
-|[Igel](igel)|
-|[& more](&-more)|
-
-The best in virtualization. From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.
-
-
-
-Covering the gamut of things for virtual computing. From vSphere, Horizon, Workspace ONE and much more.
-
-
-|---|
-When it comes to endpoint management, security and employee experience: Igel.
-
-
-The place to find the stuff that isn't exclusive to Citrix or VMware's application delivery platforms. It's more goodness.
+|Topics||
+|---|---|
+|[Citrix](citrix)|From Citrix Netscaler to Virtual Applications & Desktops with a little bit of Citrix ADM and XenServer.|
+|[VMware](vmware)|Covering the gamut of things for virtual computing. From vSphere, Horizon, Workspace ONE and much more.|
+|[Igel](igel)|When it comes to endpoint management, security and employee experience: Igel.|
+|[& more](&-more)|The place to find the stuff that isn't exclusive to Citrix or VMware's application delivery platforms. It's more goodness.|
