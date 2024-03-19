@@ -5,19 +5,17 @@
 ###  Wiki for Virtualize Brief
 Good place to start. Here you'll find a deeper dive into documentation and how tos providing a deeper insight on each subject.
 
-# Collection
-The real meat and potatoes around here. Set of things laid out in subject matters.
+# Topics
+### Citrix
+...
 
-- **Citrix Virtual Apps & Desktops** [](https://github.com/virtualizebrief/collection/wiki/Citrix-Virtual-App-&-Desktop-tools) <br>
-Collection of powershell scripts for unlocking the features of a Citrix site. Works for both on-prem and cloud platforms.
+### VMware
+...
 
-- **Igel profiles** [](Igel-Profiles) <br>
-Profiles for configuring Igel devices. From themese to idle reboot schedules and more.
+### Igel
+...
 
-- **Real print** [](Real-print) <br>
-Enterprise print solution taylor for Citrix though would do well in many deployments.
-
-- **Storefront** [](Storefront) <br>
-Selection of custom themes and the end user session manager application and website.
+### & more
+...
 
 
