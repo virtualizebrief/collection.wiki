@@ -8,8 +8,11 @@ Good place to start. Here you'll find a deeper dive into documentation and how t
 
 
 |[Citrix](citrix)|
+|---|
 |[VMware](vmware)|
+|---|
 |[Igel](igel)|
+|---|
 |[& more](&-more)|
 |---|
 
